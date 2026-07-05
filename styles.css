@@ -1,0 +1,58 @@
+:root {
+  --card-red: #c8102e;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+  background: var(--card-red);
+}
+
+html {
+  min-height: -webkit-fill-available;
+}
+
+body {
+  min-height: 100svh;
+  min-height: -webkit-fill-available;
+  overflow: hidden;
+  color: white;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  -webkit-text-size-adjust: 100%;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+
+.card-screen {
+  display: grid;
+  width: 100vw;
+  height: 100vh;
+  height: 100svh;
+  min-height: -webkit-fill-available;
+  margin: 0;
+  padding:
+    max(env(safe-area-inset-top), 0px)
+    max(env(safe-area-inset-right), 0px)
+    max(env(safe-area-inset-bottom), 0px)
+    max(env(safe-area-inset-left), 0px);
+  place-items: center;
+  background: var(--card-red);
+}
+
+.allergy-card {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: 100vw;
+  max-height: 100svh;
+  object-fit: contain;
+  object-position: center;
+  user-select: none;
+  -webkit-user-drag: none;
+}
